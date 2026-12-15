@@ -1256,3 +1256,187 @@ th, td {
     box-shadow: inset 0 -2px #347bb2;
   }
 }
+
+
+/* =====================================================
+   VLC ERROR CORRECTION DASHBOARD
+===================================================== */
+
+.secondary-stats {
+  margin-top: 20px;
+}
+
+.correction-panel {
+  margin-top: 24px;
+}
+
+.section-subheading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #25483d;
+  margin: 24px 0 14px;
+}
+
+.correction-message-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.correction-message {
+  padding: 20px;
+  background: #f4f8f6;
+  border: 1px solid #dce8e1;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.correction-message span {
+  display: block;
+  font-size: 12px;
+  color: #718078;
+  margin-bottom: 12px;
+}
+
+.correction-message strong {
+  display: block;
+  font-size: 18px;
+  color: #1b4238;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.correction-details {
+  padding: 20px;
+  border: 1px solid #e0e8e3;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.correction-details h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: #25483d;
+}
+
+.correction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e8eee9;
+  font-size: 14px;
+}
+
+.correction-row:last-child {
+  border-bottom: none;
+}
+
+.correction-row span {
+  color: #718078;
+}
+
+.correction-row strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.result-success {
+  color: #248b65 !important;
+}
+
+.result-error {
+  color: #c44d4d !important;
+}
+
+/* Verification result */
+
+.correction-footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 18px;
+  background: #edf7f1;
+  border-radius: 10px;
+  color: #248b65;
+}
+
+.correction-footer.rejected {
+  background: #fff0ee;
+  color: #c44d4d;
+}
+
+.correction-footer strong {
+  display: block;
+  font-size: 14px;
+}
+
+.correction-footer p {
+  margin: 5px 0 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.crc-details {
+  margin-bottom: 10px;
+}
+
+/* Additional communication status */
+
+.table-status.corrected {
+  background: #e6f4ee;
+  color: #21865f;
+}
+
+/* MQTT error notification */
+
+.mqtt-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  background: #fff1ef;
+  border: 1px solid #f1d2cd;
+  border-radius: 9px;
+  color: #bd5147;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1024px) {
+  .correction-message-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .correction-message-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .correction-row {
+    font-size: 13px;
+  }
+
+  .correction-message strong {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .correction-row {
+    align-items: flex-start;
+  }
+
+  .correction-row strong {
+    max-width: 55%;
+  }
+}
+
