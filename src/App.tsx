@@ -88,8 +88,9 @@ interface CommunicationLog {
 const TELEMETRY_TOPIC =
   "factory/lighting/node01/telemetry";
 
-const MQTT_URL = "ws://10.38.22.147:9001";
+//const MQTT_URL = "ws://10.38.22.147:9001";
 //const MQTT_URL = "ws://192.168.8.187:9001";
+const MQTT_URL = "ws://10.70.217.147:9001";
 
 // ======================================================
 // HELPER FUNCTIONS
